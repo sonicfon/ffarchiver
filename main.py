@@ -8,12 +8,12 @@ import os
 import time
 mode = 0
 root = Tk()
-folger_unfiltered = 'C:/Users/Flyers3/Desktop/ls/sorttest/unfiltered'
-folger_images = 'C:/Users/Flyers3/Desktop/ls/sorttest/images'
-folger_video = 'C:/Users/Flyers3/Desktop/ls/sorttest/video'
-folger_audio = 'C:/Users/Flyers3/Desktop/ls/sorttest/audio'
-folger_doc = 'C:/Users/Flyers3/Desktop/ls/sorttest/doc'
-folger_misc = 'C:/Users/Flyers3/Desktop/ls/sorttest/misc'
+folger_unfiltered = 'C:/Users/Public/Desktop/ls/sorttest/unfiltered'
+folger_images = 'C:/Users/Public/Desktop/ls/sorttest/images'
+folger_video = 'C:/Users/Public/Desktop/ls/sorttest/video'
+folger_audio = 'C:/Users/Public/Desktop/ls/sorttest/audio'
+folger_doc = 'C:/Users/Public/Desktop/ls/sorttest/doc'
+folger_misc = 'C:/Users/Public/Desktop/ls/sorttest/misc'
 e = Entry(root)
 e.grid(row = 4, column = 0)
 myLabel = Label(root, text="1 - Отслеживание папки")
